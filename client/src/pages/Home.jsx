@@ -1,4 +1,5 @@
 import Description from "../components/Description";
+import GenerateBtn from "../components/GenerateBtn";
 import Header from "../components/Header";
 import Steps from "../components/Steps";
 import Testimonial from "../components/Testimonial";
@@ -9,7 +10,8 @@ const Home = () => {
       <Header />
       <Steps />
       <Description />
-      <Testimonial/>
+      <Testimonial />
+      <GenerateBtn />
     </div>
   );
 };
